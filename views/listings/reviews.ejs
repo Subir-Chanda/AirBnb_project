@@ -1,0 +1,32 @@
+<% layout("layouts/boilerplate.ejs") %>
+
+<link rel="stylesheet" href="/css/reviews.css">
+
+<h1 class="review-title">Add Review</h1>
+
+<div class="review-page">
+
+    <form action="/listings/<%= listing_id %>/reviews" method="POST">
+
+        <label>Your Name</label>
+        <input type="text" name="review[user]" placeholder="Enter your name" required>
+
+        <label>Rating</label>
+        <select name="review[rating]">
+            <option value="5">5 ⭐</option>
+            <option value="4">4 ⭐</option>
+            <option value="3">3 ⭐</option>
+            <option value="2">2 ⭐</option> 
+            <option value="1">1 ⭐</option>
+        </select>
+
+        <label>Comment</label>
+        <textarea name="review[comment]" placeholder="Write your review"></textarea>
+
+        <button type="submit">Submit Review</button>
+
+    </form>
+
+</div>
+
+<%- include("../partials/footer.ejs") %>

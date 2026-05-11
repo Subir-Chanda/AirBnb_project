@@ -1,0 +1,97 @@
+/* GLOBAL FIX (removes horizontal scroll) */
+html, body {
+    overflow-x: hidden;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* TITLE */
+.review-title {
+    text-align: center;
+    margin: 30px 0;
+    font-size: 28px;
+    font-weight: 600;
+    color: #222;
+}
+
+/* PAGE WRAPPER */
+.review-page {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 20px;
+}
+
+/* FORM CARD */
+form {
+    width: 100%;
+    max-width: 450px;   /* 🔥 controls width */
+    background: #fff;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+}
+
+/* LABELS */
+label {
+    font-weight: 600;
+    color: #333;
+    font-size: 14px;
+}
+
+/* INPUTS */
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0 18px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+/* FOCUS EFFECT */
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #ff385c;
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(255, 56, 92, 0.2);
+}
+
+/* TEXTAREA */
+textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+/* BUTTON */
+button {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(45deg, #ff385c, #ff7e5f);
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+/* BUTTON HOVER */
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(255, 56, 92, 0.4);
+}
+
+/* BUTTON CLICK */
+button:active {
+    transform: scale(0.97);
+}

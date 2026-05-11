@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Register</title>
+
+    <link rel="stylesheet" href="/css/register.css">
+
+</head>
+<body>
+
+    <div class="register-container">
+
+        <div class="register-card">
+
+            <h1>Create Account</h1>
+
+
+            <!-- ERROR FLASH -->
+
+            <% if(error && error.length > 0){ %>
+
+                <div class="flash-error">
+
+                    <%= error %>
+
+                </div>
+
+            <% } %>
+
+
+            <!-- REGISTER FORM -->
+
+            <form action="/register" method="POST">
+
+                <input 
+                    type="text"
+                    name="username"
+                    placeholder="Enter Username"
+                    required
+                >
+
+                <input 
+                    type="email"
+                    name="email"
+                    placeholder="Enter Email"
+                    required
+                >
+
+                <input 
+                    type="password"
+                    name="password"
+                    placeholder="Enter Password"
+                    required
+                >
+
+                <button class="register-btn" type="submit">
+
+                    Register
+
+                </button>
+
+            </form>
+
+
+            <!-- LOGIN LINK -->
+
+            <div class="register-link">
+
+                <a href="/login">
+
+                    Already have an account? Login
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

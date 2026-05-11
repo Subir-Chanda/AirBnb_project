@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login</title>
+
+    <link rel="stylesheet" href="/css/login.css">
+
+</head>
+<body>
+
+    <div class="login-container">
+
+        <div class="login-card">
+
+            <h1>Login</h1>
+
+
+            <!-- SUCCESS FLASH -->
+
+            <% if(success && success.length > 0){ %>
+
+                <div class="flash-message">
+
+                    <%= success %>
+
+                </div>
+
+            <% } %>
+
+
+            <!-- ERROR FLASH -->
+
+            <% if(error && error.length > 0){ %>
+
+                <div class="flash-error">
+
+                    <%= error %>
+
+                </div>
+
+            <% } %>
+
+
+            <!-- LOGIN FORM -->
+
+            <form action="/login" method="POST">
+
+                <input 
+                    type="text"
+                    name="username"
+                    placeholder="Enter Username"
+                    required
+                >
+
+                <input 
+                    type="password"
+                    name="password"
+                    placeholder="Enter Password"
+                    required
+                >
+
+                <button class="login-btn" type="submit">
+
+                    Login
+
+                </button>
+
+            </form>
+
+
+            <!-- REGISTER LINK -->
+
+            <div class="login-link">
+
+                <a href="/register">
+
+                    Don't have an account? Sign up
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html> 

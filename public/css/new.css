@@ -1,0 +1,111 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f7f7f7;
+}
+
+/* PAGE WRAPPER */
+.page-container {
+    
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+
+    padding: 40px 20px;
+    margin-top: 20px;
+}
+
+/* FORM BOX */
+.form-container {
+        margin-top: 30px;
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+
+    width: 100%;
+    max-width: 500px;
+
+     margin: 30px auto 0;
+
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+/* TITLE */
+.form-container h1 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 28px;
+    color: #222;
+}
+
+/* FORM GROUP */
+.form-group {
+    margin-bottom: 15px;
+}
+
+/* LABEL */
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+}
+
+/* INPUTS */
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s;
+}
+
+/* FOCUS EFFECT */
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #ff385c;
+    box-shadow: 0 0 5px rgba(255,56,92,0.3);
+}
+
+/* TEXTAREA */
+textarea {
+    height: 90px;
+    resize: none;
+}
+
+/* BUTTON */
+.submit-btn {
+    width: 100%;
+    padding: 12px;
+
+    background: #ff385c;
+    color: white;
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 16px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* HOVER */
+.submit-btn:hover {
+    background: #e03150;
+}
+
+/* CLICK */
+.submit-btn:active {
+    transform: scale(0.97);
+}

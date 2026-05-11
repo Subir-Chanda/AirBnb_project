@@ -1,0 +1,102 @@
+<link rel="stylesheet" href="/stylesheet.css">
+
+<% layout("layouts/boilerplate.ejs") %>
+<!-- flash message -->
+<% if(success && success.length > 0){ %>
+
+    <div class="flash-message success" id="flash-message">
+
+        <%= success %>
+
+    </div>
+
+<% } %>
+
+
+<% if(error && error.length > 0){ %>
+
+    <div class="flash-message error" id="flash-error">
+
+        <%= error %>
+
+    </div>
+
+<% } %>
+
+
+<div class="container">
+
+
+    <!-- HEADER -->
+<div class="header-row">
+
+    <h1 class="title">All Listings</h1>
+
+    <div class="header-buttons">
+
+        <form method="GET" action="/listings/new">
+
+            <button class="button" type="submit">
+                Add New Listing
+            </button>
+
+        </form>
+            
+        <% if(currUser){ %>
+
+            <span>
+                Welcome <%= currUser.username %>
+            </span>
+
+            <form action="/logout" method="GET">
+
+                <button class="button logout-btn" type="submit">
+                    Logout
+                </button>
+
+            </form>
+
+        <% } %>
+
+        </div>
+
+    </div>
+
+    <!-- GRID -->
+    <div class="card-container">
+        <% listings.forEach(listing => { %>
+
+            <a href="/listings/<%= listing._id %>" class="card">
+
+                <!-- IMAGE -->
+                <div class="card-img">
+                    <img src="<%= listing.image %>" loading="lazy" alt="listing image">
+                </div>
+
+                <!-- INFO -->
+                <div class="card-body">
+                    <h3><%= listing.title %></h3>
+                    <p>₹<%= listing.price %> / night</p>
+                </div>
+
+            </a>
+
+        <% }) %>
+    </div>
+
+</div>
+<!-- js for flash duration 3 second -->
+<script>
+    setTimeout(() => {
+        const flash = document.getElementById("flash-message");
+
+        if (flash) {
+            flash.style.opacity = "0";
+
+            setTimeout(() => {
+                flash.remove();
+            }, 500);
+        }
+    }, 5000);
+</script>
+<%- include("../partials/footer.ejs") %>
